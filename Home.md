@@ -1,4 +1,4 @@
-*SRecordizer*
+# SRecordizer
 
 _**Please note the executable and required DLLs are located in the 'SRecordizer1.1b2.zip' file at the source root folder.**_
 
