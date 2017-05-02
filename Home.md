@@ -2,7 +2,7 @@
 
 _**Please note the executable and required DLLs are located in the 'SRecordizer1.1b2.zip' file at the source root folder.**_
 
-[Here's a handy shortcut to the 1.1b2 download!](https://github.com/BigWinston/SRecordizer/blob/master/SRecordizer1.1b2.zip)
+[Here's a handy shortcut to the 1.1b2 download!](https://github.com/BigWinston/SRecordizer/raw/master/SRecordizer1.1b2.zip)
 
 ***
 
